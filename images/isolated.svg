@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250">
+  <rect width="760" height="250" rx="20" fill="#edf5fa"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle"
+     fill="#12314a" font-size="24"><path d="M120 115 L245 55" stroke="#17648b" stroke-width="5" fill="none"/><path d="M245 55 L330 145" stroke="#17648b" stroke-width="5" fill="none"/><path d="M120 115 L330 145" stroke="#17648b" stroke-width="5" fill="none"/><circle cx="120" cy="115" r="22" fill="#17648b"/><text x="120" y="123" fill="white">A</text><circle cx="245" cy="55" r="22" fill="#17648b"/><text x="245" y="63" fill="white">Б</text><circle cx="330" cy="145" r="22" fill="#17648b"/><text x="330" y="153" fill="white">В</text><circle cx="630" cy="110" r="22" fill="#17648b"/><text x="630" y="118" fill="white">Я</text><text x="380" y="221">Когда не добавили в общий чат.</text></g>
+</svg>

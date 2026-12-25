@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250">
+  <rect width="760" height="250" rx="20" fill="#edf5fa"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle"
+     fill="#12314a" font-size="24"><path d="M100 145 L370 48" stroke="#17648b" stroke-width="5" fill="none"/><path d="M370 48 L655 145" stroke="#17648b" stroke-width="5" fill="none"/><path d="M100 145 L655 145" stroke="#17648b" stroke-width="5" fill="none"/><circle cx="100" cy="145" r="22" fill="#17648b"/><text x="100" y="153" fill="white">Я</text><circle cx="370" cy="48" r="22" fill="#17648b"/><text x="370" y="56" fill="white">Б</text><circle cx="655" cy="145" r="22" fill="#17648b"/><text x="655" y="153" fill="white">Д</text><text x="225" y="77">1</text><text x="520" y="77">1</text><text x="385" y="135">99</text><text x="380" y="222">«Зато без пересадок!»</text></g>
+</svg>

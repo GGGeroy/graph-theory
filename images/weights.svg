@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250">
+  <rect width="760" height="250" rx="20" fill="#edf5fa"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle"
+     fill="#12314a" font-size="24"><path d="M130 125 L365 45" stroke="#17648b" stroke-width="5" fill="none"/><path d="M130 125 L365 200" stroke="#17648b" stroke-width="5" fill="none"/><path d="M365 45 L365 200" stroke="#17648b" stroke-width="5" fill="none"/><path d="M365 45 L620 125" stroke="#17648b" stroke-width="5" fill="none"/><path d="M365 200 L620 125" stroke="#17648b" stroke-width="5" fill="none"/><circle cx="130" cy="125" r="22" fill="#17648b"/><text x="130" y="133" fill="white">A</text><circle cx="365" cy="45" r="22" fill="#17648b"/><text x="365" y="53" fill="white">B</text><circle cx="365" cy="200" r="22" fill="#17648b"/><text x="365" y="208" fill="white">C</text><circle cx="620" cy="125" r="22" fill="#17648b"/><text x="620" y="133" fill="white">D</text><text x="230" y="69">4</text><text x="228" y="185">1</text><text x="390" y="129">2</text><text x="507" y="69">1</text><text x="510" y="185">7</text></g>
+</svg>
